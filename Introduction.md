@@ -1,4 +1,4 @@
-[Français](../blob/main/docs/wiki/fr/README.md) - [English](../blob/main/docs/wiki/en/README.md) - [中文](../blob/main/docs/wiki/zh/README.md) - [Espagnol](../blob/main/docs/wiki/sp/README.md) - [日本語](../blob/main/docs/wiki/ja/README.md)
+[Français](../blob/main/docs/wiki/fr/README.md) - [English](../blob/main/docs/wiki/en/README.md) - [中文](../blob/main/docs/wiki/zh/README.md) - [Español](../blob/main/docs/wiki/sp/README.md) - [日本語](../blob/main/docs/wiki/ja/README.md)
 
 ![yrexpert_logo.png](../blob/main/docs/wiki/fr/yrexpert_logo.png)
 
@@ -9,12 +9,12 @@ This wiki is a community resource for the YRExpert project. It contains informat
 ## Choose your language
 
 Please select your preferred language to view the wiki content in that language:
-
-- [English](en) - English documentation and resources.
-- [Français](fr) - Documentation et ressources en français.
-- [Español](es) - Documentación y recursos en español.
+./fr/
+- [English](../blob/main/docs/wiki/en/README.md) - English documentation and resources.
+- [Français](../blob/main/docs/wiki/fr/README.md) - Documentation et ressources en français.
+- [Español](../blob/main/docs/wiki/sp/README.md) - Documentación y recursos en español.
 - [Deutsch](de) - Dokumentation und Ressourcen auf Deutsch.
-- [中文](zh) - 中文文档和资源。
+- [中文](中文](../blob/main/docs/wiki/zh/README.md) - 中文文档和资源。
 - [日本語](ja) - 日本語のドキュメントとリソース。
 
 Please click on the link corresponding to your language to access the wiki content in the chosen language.
