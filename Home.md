@@ -1,1 +1,1 @@
-[Introduction](..docs/README.md)
+[Introduction](../README.md)
