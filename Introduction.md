@@ -1,4 +1,4 @@
-[Français](./fr/README.md) - [English](./en/README.md) - [中文](./zh/README.md) - [Espagnol](./sp/README.md) - [日本ais](./ja/README.md)
+[Français](../docs/fr/README.md) - [English](./en/README.md) - [中文](./zh/README.md) - [Espagnol](./sp/README.md) - [日本ais](./ja/README.md)
 
 ![yrexpert_logo.png](./fr/yrexpert_logo.png)
 
