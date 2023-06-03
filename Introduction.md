@@ -2,7 +2,7 @@
 
 ![yrexpert_logo.png](../blob/main/docs/wiki/fr/yrexpert_logo.png)
 
-![https://github.com/yrelay/yrexpert/raw/main/docs/wiki/fr/yrexpert_logo.png](Y)
+![yrexpert_logo.png](https://github.com/yrelay/yrexpert/raw/main/docs/wiki/fr/yrexpert_logo.png)
 
 # Welcome to the YRExpert Project Wiki
 
