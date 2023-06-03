@@ -10,11 +10,11 @@ This wiki is a community resource for the YRExpert project. It contains informat
 
 Please select your preferred language to view the wiki content in that language:
 ./fr/
-- [English](../blob/main/docs/wiki/en/README.md) - English documentation and resources.
-- [Français](../blob/main/docs/wiki/fr/README.md) - Documentation et ressources en français.
-- [Español](../blob/main/docs/wiki/es/README.md) - Documentación y recursos en español.
+- [English](https://github.com/yrelay/yrexpert//blob/main/docs/wiki/en/README.md) - English documentation and resources.
+- [Français](https://github.com/yrelay/yrexpert//blob/main/docs/wiki/fr/README.md) - Documentation et ressources en français.
+- [Español](https://github.com/yrelay/yrexpert//blob/main/docs/wiki/es/README.md) - Documentación y recursos en español.
 - [Deutsch](de) - Dokumentation und Ressourcen auf Deutsch.
-- [中文](中文](../blob/main/docs/wiki/zh/README.md) - 中文文档和资源。
+- [中文](https://github.com/yrelay/yrexpert/blob/main/docs/wiki/zh/README.md) - 中文文档和资源。
 - [日本語](ja) - 日本語のドキュメントとリソース。
 
 Please click on the link corresponding to your language to access the wiki content in the chosen language.
