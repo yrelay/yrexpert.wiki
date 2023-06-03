@@ -1,6 +1,6 @@
-[Français](../blob/main/docs/wiki/fr/README.md) - [English](./en/README.md) - [中文](./zh/README.md) - [Espagnol](./sp/README.md) - [日本ais](./ja/README.md)
+[Français](../blob/main/docs/wiki/fr/README.md) - [English](../blob/main/docs/wiki/en/README.md) - [中文](../blob/main/docs/wiki/zh/README.md) - [Espagnol](../blob/main/docs/wiki/sp/README.md) - [日本語](../blob/main/docs/wiki/ja/README.md)
 
-![yrexpert_logo.png](./fr/yrexpert_logo.png)
+![yrexpert_logo.png](../blob/main/docs/wiki/fr/yrexpert_logo.png)
 
 # Welcome to the YRExpert Project Wiki
 
