@@ -2,6 +2,8 @@
 
 ![yrexpert_logo.png](../blob/main/docs/wiki/fr/yrexpert_logo.png)
 
+![https://github.com/yrelay/yrexpert/raw/main/docs/wiki/fr/yrexpert_logo.png](Y)
+
 # Welcome to the YRExpert Project Wiki
 
 This wiki is a community resource for the YRExpert project. It contains information, guides, and resources to help you understand and contribute to the project.
@@ -33,7 +35,7 @@ Please refer to the CONTRIBUTING.md file for more details on the contribution pr
 
 ## Need help?
 
-If you have any questions or issues related to the wiki or the project, feel free to [open an issue](https://github.com/your-repository/issues) to ask for assistance. The community will be happy to help!
+If you have any questions or issues related to the wiki or the project, feel free to [open an issue](https://github.com/yrexpert/issues) to ask for assistance. The community will be happy to help!
 
 We hope you find this wiki helpful and informative. Happy reading and contributing!
 
