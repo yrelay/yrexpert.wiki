@@ -1,1 +1,1 @@
-Welcome to the yrexpert wiki!
+[Introduction](..docs/README.md)
